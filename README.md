@@ -1,9 +1,14 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:32145F,35:6335B5,70:E94BAF,100:F99A45&section=header&text=Hey+there,+I'm+Akshita!+%E2%9C%A8&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=33&desc=Learn+%E2%80%A2+Build+%E2%80%A2+Vibe+%E2%80%A2+Repeat&descSize=18&descAlignY=56&descColor=ffffff" />
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:10002B,35:3A0CA3,70:7209B7,100:00B4D8&section=header&text=Hey+there,+I'm+Akshita!+%E2%9C%A8&fontSize=30&fontColor=A5C8FF&animation=fadeIn&fontAlignY=32&desc=Learn+%E2%80%A2+Build+%E2%80%A2+Vibe+%E2%80%A2+Repeat&descSize=18&descAlignY=55&descColor=D66BFF"
+    alt="Hey there, I'm Akshita!"
+  />
 </div>
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3500&pause=900&color=D946A6&center=true&vCenter=true&width=750&lines=Curiosity+running,+brain+buffering+%F0%9F%92%AD%3BA+little+chaos+is+part+of+the+process+%F0%9F%A6%8B%3BToo+many+tabs+open,+both+literally+and+mentally+%F0%9F%92%BB%3BSomewhere+between+figuring+it+out+and+winging+it+%F0%9F%8C%99" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=750&lines=Curiosity+running,+brain+buffering+%F0%9F%92%AD%3BA+little+chaos+is+part+of+the+process+%F0%9F%A6%8B%3BToo+many+tabs+open,+both+literally+and+mentally+%F0%9F%92%BB%3BSomewhere+between+figuring+it+out+and+winging+it+%F0%9F%8C%99" alt="Typing animation">
 </p>
 
 <p align="center">
@@ -80,4 +85,4 @@
   </a>
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:32145F,35:6335B5,70:E94BAF,100:F99A45&section=footer" alt="Footer wave">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:10002B,35:3A0CA3,70:7209B7,100:00B4D8&section=footer" alt="Footer wave">
