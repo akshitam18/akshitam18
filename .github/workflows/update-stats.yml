@@ -66,7 +66,7 @@ jobs:
           token: ${{ secrets.GH_STATS_TOKEN }}
  
       - name: Generate Contribution Streak
-        uses: zients/github-readme-streak-stats@v2
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: 'user=akshitam18&theme=dark&hide_border=true&disable_animations=true'
           path: profile/streak.svg
